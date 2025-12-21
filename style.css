@@ -8,6 +8,7 @@ body{
     font-family: outfit, sans-serif;
     font-weight: 400px, 700px;
     background-color:  hsl(212, 45%, 89%);
+    padding: 100px;
 }
 .everything {
     background-color:  hsl(0, 0%, 100%);
